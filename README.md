@@ -49,23 +49,26 @@
 ## About Me — Ahsan Habib
  
 <p>
-  <img align="right" width="300" src="/assets/programmer.gif" alt="Ahsan Habib coding animation" />
-  <samp>
-  💻 &ensp; Fullstack Developer with 2+ years of hands-on experience
-  building web applications.
- 
-  🛠️ &ensp; **Tech Stack:** AdonisJS · Next.js · MySQL · REST APIs · TypeScript
- 
-  🚀 &ensp; Passionate about clean, scalable code and delivering
-  end-to-end solutions — from database design to pixel-perfect UIs.
- 
-  🌱 &ensp; **Exploring:** System Design · Performance Optimization ·
-  Cloud Architecture · Distributed Systems
- 
-  🤝 &ensp; Open to collaboration on fullstack projects and open-source
-  contributions.
- 
-  </samp>
+<img align="right" width="300" src="/assets/programmer.gif" alt="Ahsan Habib coding animation" />
+<samp>
+💻 &ensp; Fullstack Developer with 2+ years of hands-on experience
+building scalable web applications.
+
+🛠️ &ensp; **Tech Stack:** AdonisJS · Next.js · Node.js · MySQL ·
+PostgreSQL · REST APIs · TypeScript
+
+🤖 &ensp; **AI Engineering:** RAG · AI Agents · MCP · LLM Integration ·
+Prompt Engineering · Tool Calling · Embeddings · pgvector
+
+🚀 &ensp; Passionate about building scalable backend systems,
+intelligent AI-powered applications, and delivering end-to-end solutions.
+
+🌱 &ensp; **Exploring:** System Design · Distributed Systems ·
+Cloud Architecture · AI Agent Development · RAG Pipelines
+
+🤝 &ensp; Open to collaboration on fullstack, AI-powered applications,
+and open-source projects.
+</samp>
 </p>
 <br/>
 <br/>
